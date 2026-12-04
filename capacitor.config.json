@@ -1,0 +1,11 @@
+{
+  "appId": "com.criminallife.game",
+  "appName": "Criminal Life",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
